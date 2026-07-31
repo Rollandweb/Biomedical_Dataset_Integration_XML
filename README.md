@@ -46,7 +46,7 @@ Biomedical_Dataset_Project/
 
 ## Author
 
-Rolland
+Ayoola Rolland (group 4)
 
 Federal University of Technology, Akure (FUTA)
 
