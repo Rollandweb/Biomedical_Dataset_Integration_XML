@@ -1,0 +1,6 @@
+for $d in doc("biomedical_datasets.xml")//Dataset
+return
+<Report>
+    {$d/Name}
+    {$d/Publication/Title}
+</Report>

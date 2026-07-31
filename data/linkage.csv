@@ -1,0 +1,21 @@
+Dataset,PMID,Title,RelevanceScore
+Breast Cancer Wisconsin,39293402,Radiomics in breast cancer: Current advances and future directions,0.98
+Breast Cancer Wisconsin,38031071,Machine learning-based models for the prediction of breast cancer recurrence risk,0.97
+Breast Cancer Wisconsin,39848244,Multimodal integration using a machine learning approach facilitates risk stratification in HR+/HER2- breast cancer,0.96
+Breast Cancer Wisconsin,39656775,Comprehensive bioinformatics and machine learning analyses for breast cancer staging using TCGA dataset,0.95
+Breast Cancer Wisconsin,38663911,Machine learning and new insights for breast cancer diagnosis,0.94
+Breast Cancer Wisconsin,39633027,A multimodal machine learning model for the stratification of breast cancer risk,0.93
+Breast Cancer Wisconsin,39443311,Machine learning applications in breast cancer survival and therapeutic outcome prediction based on multi-omic analysis,0.92
+Breast Cancer Wisconsin,40496857,Machine learning-based diagnostic and prognostic models for breast cancer: a new frontier on the clinical application of natural killer cell-related gene signatures in precision medicine,0.91
+Breast Cancer Wisconsin,31884065,Machine Learning Methods for Computer-Aided Breast Cancer Diagnosis Using Histopathology: A Narrative Review,0.9
+Breast Cancer Wisconsin,37302114,Predictive value of machine learning for breast cancer recurrence: a systematic review and meta-analysis,0.89
+Breast Cancer Wisconsin,37278831,Machine learning and deep learning techniques for breast cancer diagnosis and classification: a comprehensive review of medical imaging studies,0.88
+Breast Cancer Wisconsin,41382084,Machine learning-based identification of kbhb-affected tumor cell subsets as prognostic and therapeutic targets in breast cancer,0.87
+Breast Cancer Wisconsin,38592291,Breast Cancer Prediction Based on Multiple Machine Learning Algorithms,0.86
+Breast Cancer Wisconsin,37812062,Breast cancer: A comparative review for breast cancer detection using machine learning techniques,0.85
+Breast Cancer Wisconsin,35328897,Improved Machine Learning-Based Predictive Models for Breast Cancer Diagnosis,0.84
+Breast Cancer Wisconsin,39468211,Machine learning-guided synthesis of nanomaterials for breast cancer therapy,0.83
+Breast Cancer Wisconsin,34883032,Predicting and Classifying Breast Cancer Using Machine Learning,0.82
+Breast Cancer Wisconsin,32228365,New Machine Learning Applications to Accelerate Personalized Medicine in Breast Cancer: Rise of the Support Vector Machines,0.81
+Breast Cancer Wisconsin,37914431,Recent advancements in machine learning and deep learning-based breast cancer detection using mammograms,0.8
+Breast Cancer Wisconsin,37749361,Machine learning (ML) techniques to predict breast cancer in imbalanced datasets: a systematic review,0.79

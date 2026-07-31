@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+openml
+biopython
+lxml
+jupyter
+scikit-learn
